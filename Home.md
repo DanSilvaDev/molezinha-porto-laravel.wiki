@@ -1,3 +1,8 @@
 Welcome to the molezinha-porto-laravel wiki!
 
-# Commands
+#Installation    
+    ```
+    composer require silvadan/molezinha-porto-laravel
+    ```
+
+See the tabs for more details.
