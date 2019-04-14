@@ -12,7 +12,10 @@ Available Commands:
     * Options: --pivot
     
  * # molezinha:make:migration
-    * Description: Create Migration File inside the Container Specified
+    * Description: Create Migration File inside the Container Specified.
+      * If the container do not exists, it create the container folders structure first,
+      and then place the migration file inside. 
+      * If only the folder does not exists, creates it and the place the file inside.
     * Arguments:
         - Container: The Container Name - Only the Name, don't need to put the path
         - Name: The Migration File Name
